@@ -1,16 +1,24 @@
-## Hi there 👋
+# 💻 Sara Fagundes
 
-<!--
-**sarafagundes/Sarafagundes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Estudante de Ciência de Dados, com foco em análise de dados`**
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me chamo Sara Fagundes Morais, sou natural de Brasília e concluí o Ensino Médio em 2024.
+Atualmente, curso Ciência de Dados na Gran Faculdade e estou construindo minha trajetória na área de tecnologia e Análise de Dados.
+Tenho dedicado meus estudos ao desenvolvimento de conhecimentos em ferramentas de análise, bancos de dados e programação. Neste espaço, compartilho meus estudos, exercícios práticos e projetos desenvolvidos durante minha formação.
+
+---
+
+### 📚 Atualmente estudando 
+
+Excel para Análise de Dados.
+
+SQL e consultas em bancos de dados.
+
+Power BI e construção de dashboards.
+
+Fundamentos de Python.
+
+**📁Projetos**
+
+projetos serão adicionados conforme minha evolução na área.
